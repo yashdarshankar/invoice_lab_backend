@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: invoice-lab-backend
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: MISTRAL_API_KEY
+        sync: false
+        type: secret
+    healthCheckPath: /
